@@ -1,0 +1,91 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+/* Buttons */
+.btn {
+    background-color: #FF7B00;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #FFA500;
+    transform: scale(1.05);
+}
+
+/* Input */
+.shortener-form input[type="url"] {
+    width: 80%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+/* Messages */
+.message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.success {
+    color: #00FFAA;
+}
+
+.error {
+    color: #FF4C4C;
+}
+
+/* Short URL display */
+.short-url a {
+    color: #00FFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.short-url a:hover {
+    text-decoration: underline;
+}
+
+/* Back link */
+.back-link {
+    color: #FFA500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

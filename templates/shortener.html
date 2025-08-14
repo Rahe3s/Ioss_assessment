@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>URL Shortener</h1>
+        <p>Enter a URL below to generate a shortened link.</p>
+
+        <form method="POST" class="shortener-form">
+            {% csrf_token %}
+            {{ form.original_url }}
+            <button type="submit" class="btn">Shorten</button>
+        </form>
+
+        {% if message %}
+            <p class="message {% if "already" in message %}error{% else %}success{% endif %}">
+                {{ message }}
+            </p>
+        {% endif %}
+
+        {% if short_url %}
+            <p class="short-url">Shortened URL: <a href="{{ short_url }}" target="_blank">{{ short_url }}</a></p>
+        {% endif %}
+
+        <p><a href="/" class="back-link">← Back to Home</a></p>
+    </div>
+</body>
+</html>
